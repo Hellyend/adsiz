@@ -8,15 +8,33 @@ Adı olmayan bir genç, bozkırda adını arıyor. Göktürk dünyasında geçen
 
 ## İndir
 
-**[⬇ ADSIZ'ı indir (Windows)](https://github.com/Hellyend/adsiz/releases/latest/download/ADSIZ-Windows.zip)**
+Kurulum yok, ücretsiz. 64 bit bilgisayar ister.
 
-Windows 10 ya da 11, 64 bit. Kurulum yok, ücretsiz.
+### Windows 10 ve 11
+
+**[⬇ Windows için indir](https://github.com/Hellyend/adsiz/releases/latest/download/ADSIZ-Windows.zip)**
 
 1. Yukarıdaki bağlantıya bas, zip dosyası iner.
 2. Zip'e sağ tıkla, **Tümünü ayıkla** de.
 3. Çıkan klasörde **ADSIZ.exe** dosyasına çift tıkla.
 
 > **Mavi bir "Windows bilgisayarınızı korudu" ekranı çıkarsa:** Oyunun ücretli bir imzası olmadığı için çıkar. **Ek bilgi**'ye, sonra **Yine de çalıştır**'a bas.
+
+### Linux
+
+**[⬇ Linux için indir](https://github.com/Hellyend/adsiz/releases/latest/download/ADSIZ-Linux.tar.gz)**
+
+1. İnen arşive sağ tıkla, **Buraya çıkar** de.
+2. Çıkan klasörde **ADSIZ.x86_64** dosyasına çift tıkla.
+
+> **Açılmazsa:** Dosyaya sağ tıkla, **Özellikler**'de **Program olarak çalıştır**'ı işaretle. Ya da uçbirimde:
+>
+> ```sh
+> tar xzf ADSIZ-Linux.tar.gz
+> ./ADSIZ/ADSIZ.x86_64
+> ```
+
+Ubuntu, Debian, Fedora, Arch ve openSUSE'de denendi. ARM işlemcili cihazlarda (Raspberry Pi gibi) çalışmaz.
 
 ## Nasıl oynanır
 
@@ -54,4 +72,4 @@ Oyunun tek bir sırrı var: **basılı tut, halka altın olunca bırak.** Yumruk
 
 Bu oyunun senaryosu, karakterleri ve oyun mekanikleri [Hellyend](https://github.com/Hellyend)'in fikirleri ve tercihleriyle şekillendi. Kodları, çizimleri, animasyonları, müzikleri ve sesleri ise yapay zekâ (Claude ve ChatGPT) ile üretildi.
 
-[Godot Engine](https://godotengine.org) ile yapıldı. Yazı tipleri: VT323 ve Jersey 10 (SIL Open Font License). Lisans metinleri zip içindeki `LISANSLAR.txt` dosyasında.
+[Godot Engine](https://godotengine.org) ile yapıldı. Yazı tipleri: VT323 ve Jersey 10 (SIL Open Font License). Lisans metinleri indirdiğin klasördeki `LISANSLAR.txt` dosyasında.
