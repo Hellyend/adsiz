@@ -1,0 +1,57 @@
+# ADSIZ
+
+*İsimsiz Kahramanın Destanı*
+
+![ADSIZ açılış ekranı](gorseller/1-acilis.png)
+
+Adı olmayan bir genç, bozkırda adını arıyor. Göktürk dünyasında geçen, Dede Korkut hikâyelerinden beslenen 2D pixel art bir aksiyon-macera oyunu. Boğaçhan, Basat, Beyrek ve Dumrul'un gücünü ödünç alırsın, ama kendi adını kendin kazanırsın.
+
+## İndir
+
+**[⬇ ADSIZ'ı indir (Windows)](https://github.com/Hellyend/adsiz/releases/latest/download/ADSIZ-Windows.zip)**
+
+Windows 10 ya da 11, 64 bit. Kurulum yok, ücretsiz.
+
+1. Yukarıdaki bağlantıya bas, zip dosyası iner.
+2. Zip'e sağ tıkla, **Tümünü ayıkla** de.
+3. Çıkan klasörde **ADSIZ.exe** dosyasına çift tıkla.
+
+> **Mavi bir "Windows bilgisayarınızı korudu" ekranı çıkarsa:** Oyunun ücretli bir imzası olmadığı için çıkar. **Ek bilgi**'ye, sonra **Yine de çalıştır**'a bas.
+
+## Nasıl oynanır
+
+Oyunun tek bir sırrı var: **basılı tut, halka altın olunca bırak.** Yumruk, ok, kılıç, atın sıçrayışı, hepsi bununla güçlenir.
+
+| İş | Klavye ve fare | Oyun kolu |
+|---|---|---|
+| Yürü | A / D ya da oklar | Sol çubuk |
+| Zıpla | Boşluk | A |
+| Vur; tut ve altın anda bırak | Sol tık | X |
+| Atıl | Sağ tık | B |
+| Koş, haritada dörtnal git | Shift | B |
+| Kahraman seç | 1 2 3 4 ya da Q | Y |
+| Konuş, bir yere gir | E | A |
+| Duraklat | Esc | Start |
+| Tam ekran / pencere | F11 | Duraklatma menüsü |
+
+- Oyun kendi kendine kaydeder. Düşersen aynı dövüşten devam edersin.
+- Haritada **kızıl atkı** hikâyenin yerini, **sarı ünlem** uğramadığın yerleri gösterir.
+- Verdiğin küçük kararlar, sonda kazanacağın gücü belirler.
+
+## Oyundan
+
+| | |
+|---|---|
+| ![Tepegöz](gorseller/2-tepegoz.png) | ![Bozkır haritası](gorseller/3-bozkir.png) |
+| ![At yolu](gorseller/4-at-yolu.png) | ![Dede Korkut'un otağı](gorseller/5-otag.png) |
+| ![Oba](gorseller/6-oba.png) | ![Kara Burç](gorseller/7-burc.png) |
+
+## Bir hata mı buldun?
+
+[Buraya yaz](https://github.com/Hellyend/adsiz/issues/new). Hangi sahnede olduğunu söylemen yeter, ekran görüntüsü varsa daha iyi. (GitHub hesabı gerekir.)
+
+## Hakkında
+
+Bu oyunun senaryosu, karakterleri ve oyun mekanikleri [Hellyend](https://github.com/Hellyend)'in fikirleri ve tercihleriyle şekillendi. Kodları, çizimleri, animasyonları, müzikleri ve sesleri ise yapay zekâ (Claude ve ChatGPT) ile üretildi.
+
+[Godot Engine](https://godotengine.org) ile yapıldı. Yazı tipleri: VT323 ve Jersey 10 (SIL Open Font License). Lisans metinleri zip içindeki `LISANSLAR.txt` dosyasında.
