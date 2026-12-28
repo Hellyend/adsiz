@@ -98,6 +98,8 @@ Zorluğu oyunun ortasında da değiştirebilirsin.
 
 ## Hakkında
 
-Bu oyunun senaryosu, karakterleri ve oyun mekanikleri [Hellyend](https://github.com/Hellyend)'in fikirleri ve tercihleriyle şekillendi. Kodları, çizimleri, animasyonları, müzikleri ve sesleri ise yapay zekâ (Claude ve ChatGPT) ile üretildi.
+ADSIZ, Lesy'nin yazıp yönettiği bir oyundur. Hikâyesi, kahramanları, dövüşü ve dünyasının görünüşü Lesy tarafından tasarlandı.
+
+Kodları, çizimleri, animasyonları, müzikleri ve sesleri yapay zekâ (Claude ve ChatGPT) ile üretildi.
 
 [Godot Engine](https://godotengine.org) ile yapıldı. Yazı tipleri: Jersey 10 ve Jersey 15 (SIL Open Font License). Lisans metinleri indirdiğin klasördeki `LISANSLAR.txt` dosyasında.
