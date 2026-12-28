@@ -8,7 +8,7 @@ Adı olmayan bir genç, bozkırda adını arıyor. Göktürk dünyasında geçen
 
 ## İndir
 
-Kurulum yok, ücretsiz. 64 bit bilgisayar ister.
+Ücretsiz. Bilgisayarda kurulum yok, 64 bit yeter. Telefon ve tablette Android 7 ya da yenisi gerekir.
 
 ### Windows 10 ve 11
 
@@ -36,6 +36,18 @@ Kurulum yok, ücretsiz. 64 bit bilgisayar ister.
 
 Ubuntu, Debian, Fedora, Arch ve openSUSE'de denendi. ARM işlemcili cihazlarda (Raspberry Pi gibi) çalışmaz.
 
+### Android telefon ve tablet
+
+**[⬇ Android için indir](https://github.com/Hellyend/adsiz/releases/latest/download/ADSIZ-Android.apk)**
+
+1. Bu sayfayı telefonunda aç, yukarıdaki bağlantıya bas. **ADSIZ-Android.apk** iner.
+2. İnen dosyaya dokun. Telefon "bu kaynaktan yükleme" izni isterse **Ayarlar**'a gir, izni aç, geri dön.
+3. **Yükle**'ye bas, sonra **ADSIZ** simgesine dokun.
+
+> **Google Play Protect uyarı verirse:** Oyun Play Store'dan gelmediği için sorar. **Ayrıntılar**'a, sonra **Yine de yükle**'ye bas.
+
+Telefonu yan tut. iPhone ve iPad'de çalışmaz.
+
 ## Nasıl oynanır
 
 Oyunun tek bir sırrı var: **basılı tut, halka altın olunca bırak.** Yumruk, ok, kılıç, atın sıçrayışı, hepsi bununla güçlenir.
@@ -54,6 +66,8 @@ Oyunun tek bir sırrı var: **basılı tut, halka altın olunca bırak.** Yumruk
 | Konuş, bir yere gir | E | A |
 | Duraklat | Esc | Start |
 | Tam ekran / pencere | F11 | Duraklatma menüsü |
+
+**Telefonda ve tablette:** Solda yürüme çubuğu, sağda **VUR**, **ATIL**, **ZIPLA** düğmeleri var. VUR'u basılı tut, halka altın olunca parmağını kaldır. Çubuğu sonuna kadar itersen koşarsın. Haritada gideceğin yere dokun, iki parmakla yaklaş ya da uzaklaş. Kahramanları soldaki küçük düğmelerden seç. Oyun kolu bağlarsan düğmeler kaybolur.
 
 - Oyun kendi kendine kaydeder. Üç kayıt yuvan da var, geçtiğin bölüme dönebilirsin.
 - Haritada **kızıl atkı** hikâyenin yerini, **sarı ünlem** uğramadığın yerleri gösterir.
