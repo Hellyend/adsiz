@@ -48,13 +48,27 @@ Oyunun tek bir sırrı var: **basılı tut, halka altın olunca bırak.** Yumruk
 | Atıl | Sağ tık | B |
 | Koş, haritada dörtnal git | Shift | B |
 | Kahraman seç | 1 2 3 4 ya da Q | Y |
+| Haritada at sür | Gideceğin yere tıkla | Sol çubuk |
+| Haritada yaklaş, uzaklaş | Fare tekerleği | Çubuklara bas |
+| Yürüyüş sahnesini hızlandır | R basılı tut | LB |
 | Konuş, bir yere gir | E | A |
 | Duraklat | Esc | Start |
 | Tam ekran / pencere | F11 | Duraklatma menüsü |
 
-- Oyun kendi kendine kaydeder. Düşersen aynı dövüşten devam edersin.
+- Oyun kendi kendine kaydeder. Üç kayıt yuvan da var, geçtiğin bölüme dönebilirsin.
 - Haritada **kızıl atkı** hikâyenin yerini, **sarı ünlem** uğramadığın yerleri gösterir.
 - Verdiğin küçük kararlar, sonda kazanacağın gücü belirler.
+- Bozkırda birkaç sır saklı. Beklemeyi, gece durmayı ve aynı yoldan yine geçmeyi bilen bulur.
+
+### Zorluk
+
+| | Canın | Vuruşun | Son savaş |
+|---|---|---|---|
+| **Kolay** | Çok | Çok kuvvetli | En az 3 dirilme, kahramanlar yanında |
+| **Orta** | Normal | Kuvvetli | Daha güçlü düşman, 2 dirilme, kahramanlar yanında |
+| **Zor** | Normal | Daha az kuvvetli | Daha güçlü düşman, 1 dirilme, tek başınasın |
+
+Zorluğu oyunun ortasında da değiştirebilirsin.
 
 ## Oyundan
 
@@ -72,4 +86,4 @@ Oyunun tek bir sırrı var: **basılı tut, halka altın olunca bırak.** Yumruk
 
 Bu oyunun senaryosu, karakterleri ve oyun mekanikleri [Hellyend](https://github.com/Hellyend)'in fikirleri ve tercihleriyle şekillendi. Kodları, çizimleri, animasyonları, müzikleri ve sesleri ise yapay zekâ (Claude ve ChatGPT) ile üretildi.
 
-[Godot Engine](https://godotengine.org) ile yapıldı. Yazı tipleri: VT323 ve Jersey 10 (SIL Open Font License). Lisans metinleri indirdiğin klasördeki `LISANSLAR.txt` dosyasında.
+[Godot Engine](https://godotengine.org) ile yapıldı. Yazı tipleri: Jersey 10 ve Jersey 15 (SIL Open Font License). Lisans metinleri indirdiğin klasördeki `LISANSLAR.txt` dosyasında.
